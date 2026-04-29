@@ -254,11 +254,11 @@ const ProjectsSection = () => {
       slug: 'sp-gpt',
     },
     {
-      title: 'McDelivery App UI/UX Redesign',
+      title: 'KeepMeFit Fitness Web App',
       description:
-        'Redesigned McDelivery mobile app using Material Design with improved navigation and accessibility.',
+        'Designed and developed a fitness web app with activity tracking, workouts, challenges, and a functional community system.',
       tech: ['Figma', 'UI/UX'],
-      slug: 'mcdelivery-redesign',
+      slug: 'keepmefit-app',
     },
     {
       title: 'Food Delivery System (MERN)',
